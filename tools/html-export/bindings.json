@@ -1,0 +1,19 @@
+{
+  "/vehicles/{vehicle}": "/vehicles/1",
+  "/yard/fleet/{vehicle}": "/yard/fleet/1",
+  "/yard/returns/{reference}": "/yard/returns/PR-YARD-1002",
+  "/office/billing/{reference}": "/office/billing/PR-YARD-1003",
+  "/office/customers/{email}": "/office/customers/client%40prairierentals.test",
+  "/office/fleet/{id}": "/office/fleet/1",
+  "/office/history/{reference}": "/office/history/PR-YARD-1003",
+  "/office/inspections/{reference}": "/office/inspections/PR-OFFICE-HANDOFF-2003",
+  "/office/reservations/{reference}": "/office/reservations/PR-OFFICE-TODAY-2001",
+  "/admin/accounts/{id}": "/admin/accounts/admin%40prairierentals.test",
+  "/admin/accounts/{id}/edit": "/admin/accounts/admin%40prairierentals.test/edit",
+  "/admin/vehicles/{id}": "/admin/vehicles/1",
+  "/admin/vehicles/{id}/edit": "/admin/vehicles/1/edit",
+  "/admin/categories/{id}": "/admin/categories/Hybrid%20SUV",
+  "/admin/categories/{id}/edit": "/admin/categories/Hybrid%20SUV/edit",
+  "/admin/locations/{id}": "/admin/locations/1",
+  "/admin/locations/{id}/edit": "/admin/locations/1/edit"
+}
