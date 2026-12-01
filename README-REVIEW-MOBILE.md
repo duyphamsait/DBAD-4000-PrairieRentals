@@ -1,1 +1,0 @@
-Replace the two included Blade files. Run php artisan view:clear and php artisan view:cache. No database or route changes. Verify WAVE, keyboard focus, photo viewer and edit navigation on local Laravel. Existing footer layout is preserved.

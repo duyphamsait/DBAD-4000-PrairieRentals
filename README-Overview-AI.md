@@ -1,4 +1,0 @@
-# Yard Overview AI update
-Requires the previously installed Detailing-Query-Foundation patch. Replace the three Yard view files in this archive. No database, routes, controllers, global CSS or client views are changed.
-The assistant uses the existing DetailingQueue service. All current recommendations are low confidence because exact pickup times and preparation durations are unavailable. No invented high-confidence data. Review is read-only; priority updates and undo remain in the existing detailing queue. AI display preference is local to this browser; dismiss lasts until page reload. No external AI API.
-Run php artisan optimize:clear, php artisan view:cache, npm run build. Verify /yard in light/dark and mobile, review/dismiss/enable, and empty queue. Runtime not tested in this environment.
