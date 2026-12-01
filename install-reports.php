@@ -1,2 +1,0 @@
-<?php
-$path='routes/web.php';$s=file_get_contents($path);$needle="Route::get('/reports',[AdminController::class,'reports'])->name('reports');";if(!str_contains($s,$needle)){fwrite(STDERR,"Expected admin reports route not found.\n");exit(1);} $s=str_replace($needle,"Route::match(['get','post'],'/reports',[\\App\\Http\\Controllers\\AdminReportController::class,'index'])->name('reports');",$s);file_put_contents($path,$s);
