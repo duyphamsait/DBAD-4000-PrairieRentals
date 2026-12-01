@@ -1,0 +1,10 @@
+<x-layouts.staff :title="$title" role="office" :navigation="$navigation">
+<div class="office-pages">
+  <p class="office-breadcrumb"><a href="{{ route('office.reservations.show',$pending['reference']) }}">Reservation {{ $pending['reference'] }}</a> / Reassignment review</p>
+  <x-ui.alert variant="warning" title="Office approval required">No reservation has changed yet. Confirm only after reviewing the vehicle, branch, full rental-period availability and readiness source.</x-ui.alert>
+  <x-ui.card class="office-page-panel"><x-slot:header><div><p class="eyebrow">Before and after</p><h2>Review vehicle reassignment</h2></div></x-slot:header>
+    <dl class="office-detail-grid"><div><dt>Reservation</dt><dd>{{ $pending['reference'] }}</dd></div><div><dt>Current vehicle</dt><dd>{{ $pending['current_vehicle'] ?: 'Unassigned' }}</dd></div><div><dt>Proposed vehicle</dt><dd>{{ $pending['replacement']['name'] }} · {{ $pending['replacement']['id'] }}</dd></div><div><dt>Category check</dt><dd>{{ $pending['replacement']['category'] }} · matches</dd></div><div><dt>Pickup branch</dt><dd>{{ $pending['replacement']['location_name'] }} · matches reservation branch</dd></div><div><dt>Availability</dt><dd>Checked for the full rental period; no overlap recorded</dd></div><div><dt>Readiness</dt><dd>Explicitly confirmed by {{ $pending['replacement']['readiness_source'] }}</dd></div><div><dt>Reason</dt><dd>{{ $pending['reason'] }}</dd></div><div><dt>Workflow</dt><dd>{{ ucfirst($pending['source']) }} replacement selection · no pricing changes will be made</dd></div></dl>
+    <div class="office-page-actions"><form method="post" action="{{ route('office.reassignments.cancel',$pending['operation_id']) }}">@csrf<button class="ui-button ui-button--outline" type="submit">Cancel</button></form><form method="post" action="{{ route('office.reassignments.confirm',$pending['operation_id']) }}">@csrf<x-ui.button type="submit" variant="primary">Confirm reassignment</x-ui.button></form></div>
+  </x-ui.card>
+</div>
+</x-layouts.staff>

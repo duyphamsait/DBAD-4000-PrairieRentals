@@ -1,0 +1,32 @@
+{
+  "source": "design/states.json",
+  "policy": "Native interaction states remain CSS/browser behaviors; only business-relevant states are explicit props.",
+  "states": {
+    "interactive": [
+      "default",
+      "hover",
+      "pressed",
+      "focus-visible",
+      "disabled",
+      "loading"
+    ],
+    "field": [
+      "default",
+      "focus-visible",
+      "disabled",
+      "error",
+      "success"
+    ],
+    "feedback": [
+      "success",
+      "warning",
+      "error",
+      "info"
+    ],
+    "theme": [
+      "light",
+      "dark",
+      "system"
+    ]
+  }
+}

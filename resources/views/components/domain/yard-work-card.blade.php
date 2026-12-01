@@ -1,0 +1,5 @@
+@props(['record','action'=>'Open return','reinspection'=>false])
+<article class="yard-work-card"><x-domain.vehicle-image :vehicle-id="$record['vehicle_id']" :name="$record['vehicle']" :category="$record['category']" size="md" :show-caption="false"/><div class="yard-work-info"><h3>{{ $record['vehicle'] }}</h3><p>{{ $record['license_plate'] ?: 'Plate unavailable' }} · {{ $record['reference'] }}</p><p><x-ui.icon name="map-pin" size="sm"/> {{ $record['return_location'] ?: 'Location unavailable' }}</p><p>Return: {{ $record['return_date'] }}</p>
+@if($reinspection)<p>{{ $record['workflow_data']['reinspection_reason'] ?? 'Follow-up requested' }}</p>
+@endif
+</div><div class="yard-work-action"><x-domain.status-badge context="yardWorkflow" :status="$record['workflow_state']"/><x-ui.button variant="primary" size="lg" :href="route('yard.return',$record['reference'])">{{ $action }}</x-ui.button></div></article>

@@ -1,0 +1,3 @@
+@props(['label','name','help'=>null,'rows'=>4,'value'=>null])
+@php $id=$attributes->get('id',$name);$error=$errors->first($name); @endphp
+<div class="ui-field"><label class="ui-label" for="{{ $id }}">{{ $label }}</label><textarea id="{{ $id }}" name="{{ $name }}" rows="{{ $rows }}" {{ $attributes->class(['ui-input','ui-textarea',$error?'ui-input--error':'']) }} @if($help||$error) aria-describedby="{{ $id }}-description" @endif @if($error) aria-invalid="true" @endif>{{ old($name,$value) }}</textarea>@if($error)<p id="{{ $id }}-description" class="ui-field__error" role="alert">{{ $error }}</p>@elseif($help)<p id="{{ $id }}-description" class="ui-field__help">{{ $help }}</p>@endif</div>

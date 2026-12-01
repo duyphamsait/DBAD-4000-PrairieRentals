@@ -1,0 +1,3 @@
+@props(['current'=>1,'last'=>1,'baseUrl'=>null])
+@php $baseUrl=$baseUrl ?? url()->current();$query=request()->query(); @endphp
+@if($last>1)<nav class="ui-pagination" aria-label="Pagination"><a href="{{ $baseUrl.'?'.http_build_query(array_merge($query,['page'=>max(1,$current-1)])) }}" @if($current<=1) aria-disabled="true" tabindex="-1" @endif>Previous</a><span aria-current="page">Page {{ $current }} of {{ $last }}</span><a href="{{ $baseUrl.'?'.http_build_query(array_merge($query,['page'=>min($last,$current+1)])) }}" @if($current>=$last) aria-disabled="true" tabindex="-1" @endif>Next</a></nav>@endif

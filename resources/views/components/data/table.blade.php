@@ -1,0 +1,2 @@
+@props(['columns'=>[],'rows'=>[],'caption'])
+<div class="ui-table-scroll" role="region" aria-label="{{ $caption }}" tabindex="0"><table class="ui-table"><caption>{{ $caption }}</caption><thead><tr>@foreach($columns as $column)<th scope="col">{{ $column['label'] }}</th>@endforeach</tr></thead><tbody>@forelse($rows as $row)<tr>@foreach($columns as $column)<td data-label="{{ $column['label'] }}">{{ data_get($row,$column['key']) }}</td>@endforeach</tr>@empty<tr><td colspan="{{ count($columns) }}">No records to display.</td></tr>@endforelse</tbody></table></div>

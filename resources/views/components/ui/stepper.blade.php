@@ -1,0 +1,2 @@
+@props(['steps'=>[],'current'=>1])
+<ol class="ui-stepper" aria-label="Progress">@foreach($steps as $index=>$step)@php $position=$index+1;$status=$position<$current?'complete':($position===$current?'current':'upcoming'); @endphp<li class="ui-stepper__step ui-stepper__step--{{ $status }}" @if($status==='current') aria-current="step" @endif><span class="ui-stepper__number">{{ $position }}</span><span>{{ $step }}</span></li>@endforeach</ol>

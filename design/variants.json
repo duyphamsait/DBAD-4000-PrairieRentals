@@ -1,0 +1,111 @@
+{
+  "button": {
+    "variants": [
+      "primary",
+      "secondary",
+      "accent",
+      "outline",
+      "ghost",
+      "danger"
+    ],
+    "sizes": [
+      "sm",
+      "md",
+      "lg"
+    ],
+    "states": [
+      "disabled",
+      "loading"
+    ]
+  },
+  "card": {
+    "variants": [
+      "default",
+      "interactive"
+    ],
+    "sizes": [
+      "sm",
+      "md",
+      "lg"
+    ]
+  },
+  "badge": {
+    "variants": [
+      "neutral",
+      "success",
+      "warning",
+      "error",
+      "info",
+      "brand",
+      "rented"
+    ],
+    "sizes": [
+      "sm",
+      "md"
+    ]
+  },
+  "input": {
+    "states": [
+      "error",
+      "success",
+      "disabled"
+    ],
+    "sizes": [
+      "sm",
+      "md",
+      "lg"
+    ]
+  },
+  "alert": {
+    "variants": [
+      "success",
+      "warning",
+      "error",
+      "info"
+    ]
+  },
+  "icon": {
+    "sizes": [
+      "sm",
+      "md",
+      "lg"
+    ]
+  },
+  "icon-button": {
+    "variants": [
+      "primary",
+      "secondary",
+      "outline",
+      "ghost",
+      "danger"
+    ],
+    "sizes": [
+      "sm",
+      "md",
+      "lg"
+    ]
+  },
+  "toast": {
+    "variants": [
+      "success",
+      "warning",
+      "error",
+      "info"
+    ]
+  },
+  "interactiveStates": {
+    "default": "Native rendered state",
+    "hover": "Gallery/browser pointer state",
+    "pressed": "Gallery/browser active state",
+    "focus-visible": "Gallery/browser keyboard state",
+    "disabled": "Native disabled attribute",
+    "loading": "Button busy state"
+  },
+  "vehicle-image": {
+    "sizes": [
+      "sm",
+      "md",
+      "lg"
+    ]
+  }
+}

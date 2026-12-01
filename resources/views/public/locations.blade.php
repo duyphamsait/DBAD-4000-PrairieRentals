@@ -1,0 +1,4 @@
+<x-layouts.app title="Rental locations">
+<section class="page-shell page-intro"><p class="eyebrow">Find us nearby</p><h1>Pick up where your trip begins.</h1><p>Explore PrairieRentals branches and choose the location that works for your plans.</p><span class="mode-label">{{ $modeLabel }}</span></section>
+<section class="page-shell location-grid">@forelse($locations as $location)<x-ui.card class="location-card"><x-slot:header><span class="location-pin"><x-ui.icon name="map-pin" /></span><h2>{{ $location['name'] }}</h2></x-slot:header><p>{{ $location['city'] }}, {{ $location['province'] }}</p><a class="text-link" href="{{ route('vehicles.index', ['pickup_location'=>$location['id']]) }}">Browse vehicles here <span aria-hidden="true">→</span></a></x-ui.card>@empty<x-ui.empty-state title="Locations unavailable" description="Branch details could not be loaded from the configured fleet source." />@endforelse</section>
+</x-layouts.app>

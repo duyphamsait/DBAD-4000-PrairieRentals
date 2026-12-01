@@ -1,0 +1,23 @@
+{
+  "surface": "neutral.0",
+  "surfaceMuted": "neutral.50",
+  "surfaceRaised": "neutral.0",
+  "foreground": "neutral.900",
+  "foregroundMuted": "neutral.500",
+  "border": "neutral.100",
+  "action": "emerald.500",
+  "actionHover": "emerald.600",
+  "accent": "amber.500",
+  "focus": "emerald.500",
+  "success": "success.500",
+  "warning": "warning.500",
+  "error": "error.500",
+  "info": "info.500",
+  "onAccent": "neutral.900",
+  "onAction": "neutral.0",
+  "onSuccess": "neutral.0",
+  "onError": "neutral.0",
+  "onInfo": "neutral.0",
+  "rented": "indigo.500",
+  "onRented": "neutral.0"
+}

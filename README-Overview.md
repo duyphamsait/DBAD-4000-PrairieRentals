@@ -1,0 +1,4 @@
+# Overview v2
+Install over Returns Polish / Overview Polish. Complete replacement CSS, dashboard and existing controller. No database changes. The featured current rental uses lifecycle classification, not dates alone. Reservations include pending records and are not described as confirmed. Shared cards and image resolver retained. Return links navigate to the Returns list, not an invented detail route. 
+
+Sources reviewed: PHASE_03_5_TASK_002.md sections 11–16; DSGN_4000_Tom_Tat_Mon_Hoc.md; Combined Weeks 01–10, Week 6 page 28 (reflow), and design-system contract. Observation: previous overview flattened current rental into a list. Prediction: featured rental and deadline improve task discovery; not measured. Verify 1440/1024/768/390/320 CSS px, native 200%/400%, both themes, keyboard, empty and long data. No runtime or accessibility conformance claim.

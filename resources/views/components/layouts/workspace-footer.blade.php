@@ -1,0 +1,1 @@
+<footer class="workspace-footer"><div class="workspace-footer__info"><span>© {{ now()->year }} PrairieRentals</span><a class="text-link" href="{{ route('contact') }}">Contact support</a></div><div class="footer-appearance"><p class="footer-appearance__label">Appearance</p><x-navigation.theme-switcher /></div></footer>

@@ -1,0 +1,3 @@
+@props(['label','icon','variant'=>'ghost','size'=>'md','disabled'=>false])
+@php $variants=['primary'=>'ui-icon-button--primary','secondary'=>'ui-icon-button--secondary','outline'=>'ui-icon-button--outline','ghost'=>'ui-icon-button--ghost','danger'=>'ui-icon-button--danger']; $sizes=['sm'=>'ui-icon-button--sm','md'=>'ui-icon-button--md','lg'=>'ui-icon-button--lg']; abort_unless(isset($variants[$variant]) && isset($sizes[$size]),500,'Unsupported icon button variant or size.'); @endphp
+<button type="button" aria-label="{{ $label }}" title="{{ $label }}" {{ $attributes->class(['ui-icon-button',$variants[$variant],$sizes[$size]]) }} @disabled($disabled)><x-ui.icon :name="$icon" /></button>

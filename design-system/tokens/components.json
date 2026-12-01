@@ -1,0 +1,17 @@
+{
+  "button": {
+    "radius": "md",
+    "fontSize": "sm",
+    "minHeight": "touchTarget"
+  },
+  "card": {
+    "radius": "lg",
+    "shadow": "sm",
+    "padding": "6"
+  },
+  "field": {
+    "radius": "md",
+    "height": "touchTarget",
+    "border": "neutral.500"
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "components": [
+    {
+      "name": "button",
+      "variants": [
+        "primary",
+        "secondary",
+        "accent",
+        "outline",
+        "ghost",
+        "danger"
+      ],
+      "sizes": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "states": [
+        "disabled",
+        "loading"
+      ],
+      "slots": [
+        "default",
+        "icon"
+      ],
+      "view": "components/ui/button.blade.php"
+    },
+    {
+      "name": "card",
+      "variants": [
+        "default",
+        "interactive"
+      ],
+      "sizes": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "slots": [
+        "header",
+        "default",
+        "footer"
+      ],
+      "view": "components/ui/card.blade.php"
+    },
+    {
+      "name": "badge",
+      "variants": [
+        "neutral",
+        "success",
+        "warning",
+        "error",
+        "info",
+        "brand",
+        "rented"
+      ],
+      "sizes": [
+        "sm",
+        "md"
+      ],
+      "slots": [
+        "default"
+      ],
+      "view": "components/ui/badge.blade.php"
+    },
+    {
+      "name": "input",
+      "sizes": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "states": [
+        "error",
+        "success",
+        "disabled"
+      ],
+      "slots": [
+        "label",
+        "help",
+        "default"
+      ],
+      "view": "components/forms/input.blade.php",
+      "props": {
+        "errorText": "optional validation message"
+      }
+    },
+    {
+      "name": "alert",
+      "slots": [
+        "title",
+        "default"
+      ],
+      "view": "components/ui/alert.blade.php",
+      "variants": [
+        "success",
+        "warning",
+        "error",
+        "info"
+      ]
+    },
+    {
+      "name": "theme-switcher",
+      "slots": [],
+      "view": "components/navigation/theme-switcher.blade.php"
+    },
+    {
+      "name": "stat-card",
+      "slots": [
+        "default"
+      ],
+      "view": "components/ui/stat-card.blade.php"
+    },
+    {
+      "name": "data-table",
+      "slots": [],
+      "view": "components/data/table.blade.php"
+    },
+    {
+      "name": "vehicle-card",
+      "slots": [
+        "default"
+      ],
+      "view": "components/domain/vehicle-card.blade.php"
+    },
+    {
+      "name": "inspection-checklist",
+      "slots": [],
+      "view": "components/domain/inspection-checklist.blade.php"
+    },
+    {
+      "name": "icon",
+      "variants": [],
+      "sizes": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "states": [],
+      "slots": [],
+      "view": "components/ui/icon.blade.php"
+    },
+    {
+      "name": "dropdown",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/ui/dropdown.blade.php"
+    },
+    {
+      "name": "dialog",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/ui/dialog.blade.php"
+    },
+    {
+      "name": "empty-state",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/ui/empty-state.blade.php"
+    },
+    {
+      "name": "select",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/forms/select.blade.php",
+      "props": [
+        "label",
+        "name",
+        "options",
+        "help"
+      ]
+    },
+    {
+      "name": "textarea",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/forms/textarea.blade.php",
+      "props": [
+        "label",
+        "name",
+        "help",
+        "rows"
+      ]
+    },
+    {
+      "name": "checkbox",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/forms/checkbox.blade.php",
+      "props": [
+        "label",
+        "name",
+        "checked",
+        "help"
+      ]
+    },
+    {
+      "name": "radio-group",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/forms/radio-group.blade.php",
+      "props": [
+        "label",
+        "name",
+        "options"
+      ]
+    },
+    {
+      "name": "pagination",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/data/pagination.blade.php",
+      "props": [
+        "current",
+        "last",
+        "baseUrl"
+      ]
+    },
+    {
+      "name": "stepper",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/ui/stepper.blade.php",
+      "props": [
+        "steps",
+        "current"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/navigation/breadcrumb.blade.php",
+      "props": [
+        "items"
+      ]
+    },
+    {
+      "name": "sidebar",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/navigation/sidebar.blade.php",
+      "props": [
+        "items",
+        "label"
+      ]
+    },
+    {
+      "name": "rental-card",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/domain/rental-card.blade.php",
+      "props": [
+        "reference",
+        "vehicle",
+        "dates",
+        "status"
+      ]
+    },
+    {
+      "name": "auth-layout",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/layouts/auth.blade.php",
+      "props": [
+        "title"
+      ]
+    },
+    {
+      "name": "staff-layout",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/layouts/staff.blade.php",
+      "props": [
+        "title",
+        "navigation"
+      ]
+    },
+    {
+      "name": "icon-button",
+      "variants": [
+        "primary",
+        "secondary",
+        "outline",
+        "ghost",
+        "danger"
+      ],
+      "sizes": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "states": [],
+      "slots": [],
+      "view": "components/ui/icon-button.blade.php",
+      "props": [
+        "label",
+        "icon",
+        "variant",
+        "size",
+        "disabled"
+      ]
+    },
+    {
+      "name": "status-badge",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/domain/status-badge.blade.php",
+      "props": [
+        "status",
+        "context"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/ui/skeleton.blade.php",
+      "props": [
+        "lines"
+      ]
+    },
+    {
+      "name": "toast",
+      "variants": [
+        "success",
+        "warning",
+        "error",
+        "info"
+      ],
+      "sizes": [],
+      "states": [],
+      "slots": [
+        "default"
+      ],
+      "view": "components/feedback/toast.blade.php",
+      "props": [
+        "message",
+        "variant"
+      ]
+    },
+    {
+      "name": "date-picker",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/forms/date-picker.blade.php",
+      "props": [
+        "label",
+        "name",
+        "help"
+      ]
+    },
+    {
+      "name": "tabs",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/ui/tabs.blade.php",
+      "props": [
+        "tabs"
+      ]
+    },
+    {
+      "name": "damage-marker",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/domain/damage-marker.blade.php",
+      "props": [
+        "location",
+        "severity",
+        "description"
+      ]
+    },
+    {
+      "name": "photo-upload",
+      "variants": [],
+      "sizes": [],
+      "states": [],
+      "slots": [],
+      "view": "components/domain/photo-upload.blade.php",
+      "props": [
+        "label",
+        "name",
+        "multiple"
+      ]
+    },
+    {
+      "name": "vehicle-image",
+      "sizes": [
+        "sm",
+        "md",
+        "lg"
+      ],
+      "slots": [],
+      "view": "components/domain/vehicle-image.blade.php"
+    },
+    {
+      "name": "mobile-menu",
+      "slots": [],
+      "view": "components/navigation/mobile-menu.blade.php"
+    }
+  ]
+}

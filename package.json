@@ -1,0 +1,30 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "npm run tokens:generate && vite build",
+        "dev": "vite",
+        "tokens:generate": "python3 scripts/generate-design-tokens.py",
+        "tokens:check": "python3 scripts/check-design-tokens.py && python3 scripts/check-token-contrast.py && python3 scripts/check-component-contracts.py && python3 scripts/check-feature-visual-values.py && python3 scripts/check-component-visual-values.py",
+        "test:e2e": "sh scripts/test-e2e.sh",
+        "lint:js": "node --check resources/js/app.js && node --check resources/js/generated/tokens.js",
+        "lint:php": "find app routes tests -name \"*.php\" -print0 | xargs -0 -n1 php -l"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.5",
+        "concurrently": "^10.0.3",
+        "fontaine": "^1.0.3",
+        "laravel-vite-plugin": "^3.1",
+        "tailwindcss": "^4.3.5",
+        "vite": "^8.0.0"
+    },
+    "optionalDependencies": {
+        "@laravel/multiplex": "^0.4.1"
+    },
+    "dependencies": {
+        "alpinejs": "^3.17.5",
+        "chart.js": "^4.6.2",
+        "lucide": "^1.80.0"
+    }
+}

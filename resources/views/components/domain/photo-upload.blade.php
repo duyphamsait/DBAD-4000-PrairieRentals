@@ -1,0 +1,3 @@
+@props(['label'=>'Add inspection photos','name'=>'evidence[]','multiple'=>true])
+@php $id=$attributes->get('id','photo-upload-'.\Illuminate\Support\Str::uuid()); @endphp
+<div class="ui-field"><label class="ui-label" for="{{ $id }}">{{ $label }}</label><input id="{{ $id }}" name="{{ $name }}" type="file" accept="image/jpeg,image/png,image/webp" @if($multiple) multiple @endif {{ $attributes->except(['id'])->class(['ui-input','ui-file-input']) }} aria-describedby="{{ $id }}-help"><p id="{{ $id }}-help" class="ui-field__help">JPEG, PNG or WebP, up to 5 MB each. Evidence stays in private demo storage.</p></div>

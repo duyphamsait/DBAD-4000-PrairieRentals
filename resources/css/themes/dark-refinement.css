@@ -1,0 +1,16 @@
+/* Dark-only compatibility layer for PrairieRentals shared surfaces.
+   Existing primitive colors; no changes to action or status semantics. */
+html[data-theme="dark"] {
+  --page-background: var(--color-graphite-950);
+  --surface: var(--color-graphite-900);
+  --surface-raised: var(--color-graphite-900);
+  --surface-muted: var(--color-graphite-800);
+  --border: var(--color-neutral-700);
+  --foreground-muted: var(--color-neutral-300);
+  background-color: var(--page-background);
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] .yard-unified.yi-shell,
+html[data-theme="dark"] .yard-unified .yi-workspace {
+  background-color: var(--page-background);
+}

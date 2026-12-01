@@ -1,0 +1,1 @@
+Shared shell for Yard pages. Based on Latest-BugFix and V7-BugFix-Source archives. Existing inspection JS retains ownership of task navigation. No route, database, or workflow changes. Back up existing layout files before installing. Run php artisan view:clear and php artisan view:cache. Browser and Laravel runtime not verified.
