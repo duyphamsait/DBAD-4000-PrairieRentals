@@ -30,6 +30,12 @@
     <nav aria-label="Mobile {{ $roleLabel }} tasks">
       <?php foreach($navigation as $item): ?><a data-draft-exit href="{{ $item['url'] }}" <?php if($item['current']??false): ?>aria-current="page"<?php endif; ?>>@if(in_array($role, ['office','admin'], true))<x-ui.icon :name="$item['icon']"/>@else @include('components.layouts.yard-nav-icon', ['label'=>$item['label']]) @endif<span>{{ $item['label'] }}</span></a><?php endforeach; ?>
     </nav>
+    <section class="yi-mobile-appearance" aria-label="Appearance"><h3>Appearance</h3><x-navigation.theme-switcher /></section>
+    <div class="yi-mobile-actions">
+      @if(in_array($role, ['yard','office'], true))<a data-draft-exit href="{{ route($role.'.profile') }}">My profile</a><a data-draft-exit href="{{ route($role.'.password') }}">Change password</a>@endif
+      <form method="post" action="{{ $logoutUrl }}">@csrf<x-ui.button type="submit" variant="ghost">Sign out</x-ui.button></form>
+      @if($role === 'yard')<form method="post" action="{{ route('yard.reset') }}" onsubmit="return confirm('Reset shared demo data? This cannot be undone.')">@csrf<x-ui.button type="submit" variant="ghost">Reset demo data</x-ui.button></form>@endif
+    </div>
   </dialog>
   <section class="yi-workspace" aria-label="{{ $workspaceLabel }}">
     <div class="yi-scroll" id="yi-scroll" tabindex="-1">@unless($inspection || request()->routeIs('office.dashboard'))<h1 class="yard-unified-title">{{ $title }}</h1>@endunless{{ $slot }}</div>

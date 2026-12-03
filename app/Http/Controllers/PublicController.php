@@ -38,7 +38,7 @@ final class PublicController extends Controller
         $filters = $request->validate([
             'q' => ['nullable', 'string', 'max:80'],
             'pickup_date' => ['nullable', 'date', 'after_or_equal:today'],
-            'return_date' => ['nullable', 'required_with:pickup_date', 'date', 'after:pickup_date'],
+            'return_date' => ['nullable', 'required_with:pickup_date', 'date', 'after_or_equal:pickup_date'],
             'pickup_location' => ['nullable', 'integer'],
             'return_location' => ['nullable', 'integer'],
             'class' => ['nullable', 'string', 'max:80'],
