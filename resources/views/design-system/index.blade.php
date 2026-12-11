@@ -10,7 +10,7 @@
         ['indigo.500', 'Rental occupancy · light', 'indigo', '500'], ['indigo.400', 'Rental occupancy · dark', 'indigo', '400'],
     ];
     $foundationItems = [
-        ['label'=>'Colors & themes','url'=>'#color-tokens','current'=>true], ['label'=>'Typography','url'=>'#typography'],
+        ['label'=>'Colors & themes','url'=>'#colors'], ['label'=>'Typography','url'=>'#typography'],
         ['label'=>'Spacing & layout','url'=>'#spacing'], ['label'=>'Elevation & radius','url'=>'#elevation'],
     ];
     $componentItems = [
@@ -62,4 +62,22 @@
 </section></div></x-ui.card>
 <x-ui.card class="playground-section" id="accessibility"><x-slot:header><h2>Accessibility and responsive behavior</h2></x-slot:header><ul><li>Keyboard skip link and visible focus indicator</li><li>Labels and descriptions are programmatically associated with inputs</li><li>Theme control exposes pressed state and respects operating system preference</li><li>Reduced motion preference is honored</li><li>Layouts reflow to one column on narrow screens; minimum interactive target is 48px</li></ul></x-ui.card>
 </div>
+<script>
+(() => {
+    const links = [...document.querySelectorAll('.playground-sidebar .ui-sidebar a[href^="#"]')];
+    if (!links.length) return;
+
+    const activate = (hash) => {
+        const selectedHash = hash || '#colors';
+        links.forEach((link) => {
+            if (link.getAttribute('href') === selectedHash) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
+        });
+    };
+
+    links.forEach((link) => link.addEventListener('click', () => activate(link.getAttribute('href'))));
+    window.addEventListener('hashchange', () => activate(window.location.hash));
+    activate(window.location.hash);
+})();
+</script>
 </x-layouts.app>
