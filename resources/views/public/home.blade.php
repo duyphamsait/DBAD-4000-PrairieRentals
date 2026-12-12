@@ -64,7 +64,7 @@ form[data-home-ui-revision="8"] .pr-home-help-panel > p {
 }
 </style>
 <section class="page-shell public-hero" aria-labelledby="home-heading">
-    <div class="public-hero__copy"><p class="eyebrow hero-eyebrow">PrairieRentals · Western Canada</p><h1 id="home-heading">A better vehicle for <em>every road ahead.</em></h1><p>Find the right car, SUV or truck for workdays, weekends and everything between.</p><a class="ui-button ui-button--primary ui-button--lg" href="#trip-search-heading">Find your vehicle</a></div>
+    <div class="public-hero__copy"><p class="eyebrow hero-eyebrow">PrairieRentals · Western Canada</p><h1 id="home-heading">A better vehicle for <em>every road ahead.</em></h1><p>Find the right car, SUV or truck for workdays, weekends and everything between.</p><a class="ui-button ui-button--accent ui-button--lg" href="#trip-search-heading">Find your vehicle</a></div>
     <section class="search-panel" aria-labelledby="trip-search-heading"><div class="search-panel__heading"><div><p class="eyebrow">Plan your trip</p><h2 id="trip-search-heading">Find your rental</h2></div></div>
         <aside class="rental-guidance" aria-label="First rental guidance"><i data-lucide="info" aria-hidden="true"></i><div><strong>First rental? Start here</strong><p>Choose your pick-up branch and rental dates first. Have your driver’s licence and payment method ready.</p></div></aside>
 
@@ -91,7 +91,7 @@ form[data-home-ui-revision="8"] .pr-home-help-panel > p {
                 <div class="home-control home-date-control"><input class="ui-input" type="date" id="{{ $name }}" name="{{ $name }}" data-home-date="{{ $ref }}" value="{{ request($name,$default) }}" required aria-describedby="{{ $name }}-hint {{ $name }}-error" aria-invalid="false"><span class="home-date-display" aria-hidden="true" x-text="dateDisplays.{{ $ref }}"></span><i data-lucide="calendar-days" aria-hidden="true"></i></div><p class="pr-home-error" data-home-error="{{ $name }}" id="{{ $name }}-error" hidden role="alert"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg><span data-error-message>@if($ref === 'returnDate')Return date cannot be before pick-up date.@endif</span></p>
             </div>
             @endforeach
-            <div class="home-trip-action"><x-ui.button type="submit" variant="primary" size="lg" :disabled="empty($locations)">Search vehicles</x-ui.button></div>
+            <div class="home-trip-action"><x-ui.button type="submit" variant="accent" size="lg" :disabled="empty($locations)">Search vehicles</x-ui.button></div>
         </form>
     </section>
     <div class="public-hero__visual"><img src="{{ asset('images/prairie-suv-hero.png') }}" alt="Representative emerald SUV on a Prairie highway at sunset" width="1774" height="887" fetchpriority="high"></div>

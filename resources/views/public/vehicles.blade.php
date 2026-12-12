@@ -21,7 +21,7 @@
     <x-forms.select label="Return location" name="return_location" :options="$locationOptions" :value="$filters['return_location'] ?? ''" placeholder="Any location" />
     <x-forms.input label="Pick-up date" name="pickup_date" type="date" x-ref="pickup" min="{{ now()->toDateString() }}" x-on:change="pickupChanged()" :value="$filters['pickup_date'] ?? now()->addDays(7)->toDateString()" />
     <x-forms.input label="Return date" name="return_date" type="date" x-ref="returnDate" x-on:change="syncValidity()" :value="$filters['return_date'] ?? now()->addDays(10)->toDateString()" />
-    <x-ui.button type="submit" variant="primary">Update search</x-ui.button>
+    <x-ui.button type="submit" variant="accent">Update search</x-ui.button>
 </form></section>
 <section class="page-shell public-section results-section">
     <header class="section-heading"><div><p class="eyebrow">{{ count($vehicles) }} options</p><h2>{{ count($vehicles) ? 'Available for your search' : 'No vehicles found' }}</h2></div></header>

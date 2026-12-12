@@ -229,7 +229,7 @@ button, input, select, textarea { font: inherit; }
 .compare-card dl,.checkout-summary dl,.profile-details,.confirmation-details { display:grid; gap:var(--spacing-3); margin-block:var(--spacing-4); }
 .compare-card dl>div,.checkout-summary dl>div,.profile-details>div,.confirmation-details>div { display:grid; gap:var(--spacing-1); padding-bottom:var(--spacing-2); border-bottom:var(--dimension-1) solid var(--border); }
 .compare-card dt,.checkout-summary dt,.profile-details dt,.confirmation-details dt { color:var(--foreground-muted); font-size:var(--text-xs); }.compare-card dd,.checkout-summary dd,.profile-details dd,.confirmation-details dd { margin:0; font-size:var(--text-sm); font-weight:var(--font-weight-semibold); }
-.location-pin { color:var(--action); }.location-card>div>p,.location-card>p { color:var(--foreground-muted); }
+.location-pin { color:var(--accent); }.location-card>div>p,.location-card>p { color:var(--foreground-muted); }
 .information-hero { display:flex; align-items:center; justify-content:space-between; gap:var(--spacing-8); padding-block:var(--spacing-12); }
 .information-mark { display:grid; place-items:center; flex:0 0 var(--dimension-200); height:var(--dimension-200); border-radius:var(--radius-full); background:var(--surface-raised); color:var(--action); box-shadow:var(--shadow-md); }.information-mark svg { width:var(--spacing-12); height:var(--spacing-12); }
 .value-number { color:var(--action); font-size:var(--text-xs); font-weight:var(--font-weight-bold); }.value-card { min-height:var(--dimension-120); }
@@ -1701,7 +1701,7 @@ button, input, select, textarea { font: inherit; }
 .office-dashboard .office-alert a{min-height:var(--layout-touch-target)}
 .office-dashboard .office-handoffs li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) auto auto;align-items:center;gap:var(--spacing-2);padding:var(--spacing-2);border-bottom:var(--dimension-1) solid var(--border);overflow-wrap:anywhere}
 .office-dashboard .office-assistant-rail{top:0;align-self:stretch;position:static}
-.office-dashboard .office-assistant-card{min-height:100%;box-shadow:none;border-radius:var(--radius-md)}
+.office-dashboard .office-assistant-card{min-height:100%;box-shadow:none;border-radius:var(--radius-md);border-top:3px solid var(--accent)}
 .office-flow,.office-flow-section,.office-flow form{display:grid;gap:var(--spacing-3);min-width:0}
 .office-flow-section{padding:var(--spacing-3);border:var(--dimension-1) solid var(--border);border-radius:var(--radius-md)}
 .office-flow h2{font-size:var(--text-xl);margin:0}.office-flow p{margin:0;overflow-wrap:anywhere}
